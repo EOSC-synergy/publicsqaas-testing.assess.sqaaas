@@ -1,16 +1,11 @@
 config:
-  credentials:
-  - id: https://github.com/PalomoIFCA/publicsqaas-testing
-    password_var: GIT_PASSWORD
-    username_var: GIT_USER
+  credentials: []
   project_repos:
     github.com/EOSC-synergy/sqaaas-tooling:
       branch: fix/updatego
       repo: https://github.com/EOSC-synergy/sqaaas-tooling
     github.com/PalomoIFCA/publicsqaas-testing:
       branch: main
-      credential_tmp: true
-      credentials_id: https://github.com/PalomoIFCA/publicsqaas-testing
       repo: https://github.com/PalomoIFCA/publicsqaas-testing
 environment:
   JPL_DOCKERFORCEBUILD: enabled
@@ -20,50 +15,50 @@ sqa_criteria:
     repos:
       github.com/PalomoIFCA/publicsqaas-testing git:
         commands:
-        - /usr/bin/env sh .sqa/script.amethyst_productive_swan.sh
-        container: qc.acc_jasmine_dizzy_walrus
+        - /usr/bin/env sh .sqa/script.lilac_mischievous_caribou.sh
+        container: qc.acc_smoke_eccentric_manatee
   QC.Doc:
     repos:
       github.com/PalomoIFCA/publicsqaas-testing find_doc_files.py:
         commands:
-        - /usr/bin/env sh .sqa/script.fern_calm_clownfish.sh
-        container: qc.doc_watermelon_restless_orangutan
+        - /usr/bin/env sh .sqa/script.isabelline_upbeat_gecko.sh
+        container: qc.doc_cloud_spontaneous_falcon
       github.com/PalomoIFCA/publicsqaas-testing git:
         commands:
-        - /usr/bin/env sh .sqa/script.onyx_peaceful_orca.sh
-        container: qc.doc_glacier_helpful_hippopotamus
+        - /usr/bin/env sh .sqa/script.cerise_loyal_parrot.sh
+        container: qc.doc_grege_tactful_wasp
       github.com/PalomoIFCA/publicsqaas-testing markdownlint:
         commands:
-        - /usr/bin/env sh .sqa/script.ice_patient_lynx.sh
-        container: qc.doc_apricot_amiable_penguin
+        - /usr/bin/env sh .sqa/script.slate_mysterious_viper.sh
+        container: qc.doc_flax_clever_hippopotamus
   QC.Lic:
     repos:
       github.com/PalomoIFCA/publicsqaas-testing licensee:
         commands:
-        - /usr/bin/env sh .sqa/script.pearl_fearless_okapi.sh
-        container: qc.lic_amaranth_amiable_eel
+        - /usr/bin/env sh .sqa/script.alabaster_dreamy_moth.sh
+        container: qc.lic_cream_industrious_beaver
   QC.Sec:
     repos:
       github.com/PalomoIFCA/publicsqaas-testing bandit:
         commands:
-        - /usr/bin/env sh .sqa/script.flax_devoted_caribou.sh
-        container: qc.sec_chocolate_perceptive_dingo
+        - /usr/bin/env sh .sqa/script.flint_visionary_marmoset.sh
+        container: qc.sec_rust_bright_thrush
   QC.Sty:
     repos:
       github.com/PalomoIFCA/publicsqaas-testing flake8:
         commands:
-        - /usr/bin/env sh .sqa/script.emerald_independent_osprey.sh
-        container: qc.sty_papaya_outgoing_uakari
+        - /usr/bin/env sh .sqa/script.mist_sympathetic_kingfisher.sh
+        container: qc.sty_porcelain_amused_swan
   QC.Uni:
     repos:
       github.com/PalomoIFCA/publicsqaas-testing pytest:
         commands:
-        - /usr/bin/env sh .sqa/script.chocolate_ardent_quokka.sh
-        container: qc.uni_gunmetal_humble_grizzly
+        - /usr/bin/env sh .sqa/script.lavender_inspired_reindeer.sh
+        container: qc.uni_ivory_forgiving_elk
   QC.Ver:
     repos:
       github.com/PalomoIFCA/publicsqaas-testing get_git_tags.py:
         commands:
-        - /usr/bin/env sh .sqa/script.fog_radiant_hamster.sh
-        container: qc.ver_kiwi_peppy_rhinoceros
+        - /usr/bin/env sh .sqa/script.amethyst_positive_unicorn.sh
+        container: qc.ver_nutmeg_silly_toad
 timeout: 5400
