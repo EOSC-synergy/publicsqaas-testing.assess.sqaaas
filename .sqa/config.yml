@@ -15,50 +15,50 @@ sqa_criteria:
     repos:
       github.com/PalomoIFCA/publicsqaas-testing git:
         commands:
-        - /usr/bin/env sh .sqa/script.orchid_curious_dragon.sh
-        container: qc.acc_magenta_upbeat_griffin
+        - /usr/bin/env sh .sqa/script.gray_agile_eagle.sh
+        container: qc.acc_peony_mysterious_wolverine
   QC.Doc:
     repos:
       github.com/PalomoIFCA/publicsqaas-testing find_doc_files.py:
         commands:
-        - /usr/bin/env sh .sqa/script.saffron_serene_jellyfish.sh
-        container: qc.doc_amethyst_peppy_okapi
+        - /usr/bin/env sh .sqa/script.lagoon_realistic_hornbill.sh
+        container: qc.doc_avocado_rugged_marmoset
       github.com/PalomoIFCA/publicsqaas-testing git:
         commands:
-        - /usr/bin/env sh .sqa/script.cerise_nervous_wildcat.sh
-        container: qc.doc_paprika_savvy_rattlesnake
+        - /usr/bin/env sh .sqa/script.olive_agile_elephant.sh
+        container: qc.doc_marigold_analytical_eagle
       github.com/PalomoIFCA/publicsqaas-testing markdownlint:
         commands:
-        - /usr/bin/env sh .sqa/script.cerise_cautious_meerkat.sh
-        container: qc.doc_mango_happy_kirin
+        - /usr/bin/env sh .sqa/script.incarnadine_brilliant_shark.sh
+        container: qc.doc_ochre_visionary_pangolin
   QC.Lic:
     repos:
       github.com/PalomoIFCA/publicsqaas-testing licensee:
         commands:
-        - /usr/bin/env sh .sqa/script.silver_optimistic_parrot.sh
-        container: qc.lic_glacier_decisive_stork
+        - /usr/bin/env sh .sqa/script.ceru_flexible_warthog.sh
+        container: qc.lic_flamingo_polite_gorilla
   QC.Sec:
     repos:
       github.com/PalomoIFCA/publicsqaas-testing bandit:
         commands:
-        - /usr/bin/env sh .sqa/script.harlequin_foolish_tiger.sh
-        container: qc.sec_bluebell_exuberant_hamster
+        - /usr/bin/env sh .sqa/script.smoke_supportive_marmoset.sh
+        container: qc.sec_cornflower_protective_porpoise
   QC.Sty:
     repos:
       github.com/PalomoIFCA/publicsqaas-testing flake8:
         commands:
-        - /usr/bin/env sh .sqa/script.boysenberry_resourceful_newt.sh
-        container: qc.sty_prussian_imaginative_vulture
+        - /usr/bin/env sh .sqa/script.gamboge_meticulous_wombat.sh
+        container: qc.sty_thunder_loving_ibis
   QC.Uni:
     repos:
       github.com/PalomoIFCA/publicsqaas-testing pytest:
         commands:
-        - /usr/bin/env sh .sqa/script.lilac_whimsical_sparrow.sh
-        container: qc.uni_turmeric_helpful_kookaburra
+        - /usr/bin/env sh .sqa/script.sage_diligent_finch.sh
+        container: qc.uni_tan_confident_hare
   QC.Ver:
     repos:
       github.com/PalomoIFCA/publicsqaas-testing get_git_tags.py:
         commands:
-        - /usr/bin/env sh .sqa/script.turquoise_savvy_sloth.sh
-        container: qc.ver_cloud_grumpy_thrush
+        - /usr/bin/env sh .sqa/script.gunmetal_persistent_mink.sh
+        container: qc.ver_marina_apprehensive_lynx
 timeout: 5400
